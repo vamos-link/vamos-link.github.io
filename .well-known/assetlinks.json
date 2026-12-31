@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vamos.android",
+      "sha256_cert_fingerprints": [
+        "C4:77:54:DF:04:07:9F:F5:F8:65:5F:23:12:C8:83:A5:BA:04:3D:64:23:68:68:F8:F8:B9:2B:CA:DC:8B:83:31"
+      ]
+    }
+  }
+]
